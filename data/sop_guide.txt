@@ -17,3 +17,183 @@
 9. Unauthorized Use and Passengers: Company vehicles are strictly for business use. Carrying unauthorized passengers or using the vehicle for personal errands without written manager approval is prohibited.
 
 10. End-of-Shift Park and Lock: At the end of each shift, park the vehicle in the designated fleet bay, remove all trash, lock all doors, and return the keys and fuel card to the Dispatch Desk.
+
+11. Drivers Per Truck (Single vs. Team Driving): Standard local and regional routes (under 500 km) require 1 assigned driver per truck. Long-haul routes exceeding 500 km or 10 hours of transit require 2 drivers (team driving) so the truck can operate safely in shifts.
+
+12. Maximum Driving Hours and Rest Breaks: A single driver must not drive more than 8 hours in a 24-hour period and must take a mandatory 30-minute rest break after every 4 hours of continuous driving.
+
+13. Load Capacity and Weighbridge Compliance: Trucks must never exceed their registered Gross Vehicle Weight (GVW). All heavy cargo loads must be weighed at an approved weighbridge before departure, and the weight slip must be uploaded to the Fleet App.
+
+14. Cargo Securing and Inspection: Before departing, drivers must verify that all cargo is properly strapped, balanced, and sealed. Refrigerated trucks (reefers) must have their temperature set and logged prior to loading.
+
+15. GPS Tracking and Route Adherence: All fleet trucks are equipped with live GPS trackers. Drivers must follow the approved route in the Fleet App; any unscheduled detour greater than 5 km requires prior approval from Fleet Dispatch.
+
+16. Toll, FASTag, and Permit Compliance: Drivers must ensure the truck's FASTag balance, road tax, fitness certificate, and national/state permits are valid before starting a trip. Report low FASTag balance to Dispatch at least 24 hours in advance.
+
+17. Driver Licensing and Medical Fitness: Every truck driver must carry a valid Heavy Motor Vehicle (HMV) license and undergo an annual medical and vision checkup. Zero tolerance applies to alcohol or drug use—any violation results in immediate suspension.
+
+18. Night Driving and Severe Weather Protocol: During heavy rain, fog, or visibility below 50 meters, drivers must reduce speed, switch on fog/hazard lights, and pull into the nearest safe truck bay until conditions improve.
+
+19. Vehicle Handover Checklist: When handing over a truck to the next shift driver, both drivers must jointly inspect the exterior, fuel level, odometer reading, and dashboard warning lights, and sign off in the Fleet App.
+
+20. Emergency Escalation Matrix: For minor mechanical issues, contact Fleet Workshop at ext. 402. For major breakdowns, accidents, or cargo theft, call Fleet Dispatch (ext. 401) and the 24/7 Emergency Helpline immediately.
+
+21. Driver Onboarding and Verification: All new drivers must complete background verification, address proof check, and a 3-day road safety orientation before being assigned a truck.
+
+22. Mandatory Documents in Cab: Every truck must carry original or verified digital copies of Registration Certificate (RC), Insurance, Pollution Under Control (PUC), Fitness Certificate, and National/State Permit.
+
+23. Seatbelt Policy: Drivers and co-drivers must wear seatbelts at all times while the truck is in motion.
+
+24. Mobile Phone Usage: Using handheld mobile phones for calls or texting while driving is strictly prohibited. Only hands-free Bluetooth calls for urgent dispatch updates are permitted.
+
+25. Dashcam Tampering: Front and cabin dashcams must remain powered on during all trips. Covering, unplugging, or tampering with dashcams is a serious policy violation.
+
+26. Fire Extinguisher Check: Every truck must carry a working ABC-type fire extinguisher (minimum 2 kg) mounted near the driver seat, inspected monthly for pressure and expiry.
+
+27. First Aid Kit: A stocked First Aid kit containing bandages, antiseptic, gauze, and burn gel must be kept in the cab and replenished after any use.
+
+28. Reflective Vest and Safety Gear: Drivers must wear a high-visibility reflective vest and safety shoes when loading, unloading, or inspecting the truck on highways.
+
+29. Wheel Chocks Usage: Whenever a truck is parked on an incline or at a loading dock, drivers must place wheel chocks behind the rear tires.
+
+30. Reversing Safety: Before reversing a truck, drivers must check all mirrors, sound the horn twice, and use a spotter if available in tight yards.
+
+31. Tailgating and Safe Distance: Maintain a minimum 4-second following distance from the vehicle ahead on highways, increasing to 6 seconds in rain or heavy traffic.
+
+32. Overtaking Rules: Never overtake on blind curves, bridges, narrow two-lane roads, or in no-overtaking zones.
+
+33. Bridge and Tunnel Height Clearance: Drivers must know their truck's exact loaded height and verify overhead clearance signs before entering bridges, underpasses, or tunnels.
+
+34. Railway Crossing Protocol: At unmanned railway crossings, drivers must stop, look both ways, and listen before crossing—never shift gears while on the tracks.
+
+35. Steep Descent Braking: On long downhill slopes, use engine braking (lower gears) instead of riding the service brakes to prevent brake fade and overheating.
+
+36. Load Distribution: Heavy cargo must be placed low and centered over the axles to prevent swaying, rollover, or uneven tire wear.
+
+37. Tarpaulin and Weatherproofing: Open-body trucks carrying weather-sensitive goods must be covered with waterproof tarpaulins tied down securely at all corners.
+
+38. Seal Verification: For sealed containers, drivers must verify the seal number against the Dispatch Manifest before departure and ensure it remains intact until delivery.
+
+39. Hazardous Materials (Hazmat): Only Hazmat-certified drivers may transport flammable, chemical, or hazardous cargo, and the truck must display proper Hazmat placards.
+
+40. Cold-Chain Reefer Monitoring: Reefer drivers must check the cargo temperature every 2 hours and immediately alert Dispatch if the temperature drifts more than 2°C from the target.
+
+41. Loading Dock Etiquette: Upon arriving at a warehouse dock, turn off the engine, set the parking brake, and wait for dock supervisor clearance before opening cargo doors.
+
+42. Detention and Waiting Time: If loading or unloading is delayed beyond 2 hours at a client site, the driver must log a Detention Alert in the Fleet App with timestamped photos.
+
+43. Proof of Delivery (POD): Drivers must collect a signed and stamped Proof of Delivery (POD) from the consignee and upload a clear photo in the Fleet App before leaving the site.
+
+44. Damaged or Short Cargo: If any cargo is damaged or missing upon delivery, note the exact discrepancy on the POD, take photos, and call Dispatch before departing.
+
+45. Refused Delivery Protocol: If a customer refuses a delivery, do not unload without written authorization from Fleet Dispatch; wait for return or reroute instructions.
+
+46. Fuel Theft Prevention: Fuel tank caps must remain locked at all times. Any sudden unexplained drop in fuel level triggers an automatic audit.
+
+47. AdBlue / DEF Top-Up: For BS6/Euro-6 diesel trucks, drivers must monitor the AdBlue (DEF) gauge and refill before it drops below 15% to avoid engine derating.
+
+48. Engine Oil Check: Check engine oil dipstick levels every morning before starting the engine; top up only with approved grade oil.
+
+49. Coolant Level Check: Inspect the coolant reservoir daily when the engine is cool. Never open a hot radiator cap.
+
+50. Brake Air Pressure Check: For air-brake trucks, allow air pressure to build to the normal operating range (100–120 PSI) before moving the vehicle.
+
+51. Air Tank Draining: Moisture traps/air tanks must be drained weekly to prevent water buildup and brake line freezing or corrosion.
+
+52. Battery Maintenance: Keep battery terminals clean and tight. Report slow cranking or dimming headlights to the Fleet Workshop immediately.
+
+53. Wiper Blades and Washer Fluid: Check windshield wipers and top up washer fluid before every trip, especially during monsoon season.
+
+54. Horn and Reverse Alarm: Both the main horn and the reverse beeper must be functional; faulty alarms must be repaired before dispatch.
+
+55. Headlight and Indicator Alignment: All headlights, brake lights, tail lights, and turn indicators must be clean and working before night travel.
+
+56. Spare Tire and Jack: Every truck must carry a roadworthy spare tire, hydraulic jack, and lug wrench stored securely in the tool compartment.
+
+57. Puncture and Flat Tire: If a tire blows out, hold the steering wheel firmly, ease off the accelerator, pull over safely, and call Roadside Assistance—never drive on a flat tire.
+
+58. Tire Rotation Schedule: Tires must be rotated every 20,000 km to ensure even tread wear and extend tire life.
+
+59. Wheel Nut Torque Check: After any tire change, re-check wheel lug nut tightness after 50–100 km of driving.
+
+60. Suspension and Leaf Springs: Inspect leaf springs, air bags, and shock absorbers weekly for cracks, sagging, or oil leaks.
+
+61. Exhaust and Emissions: Excessive black or white smoke from the exhaust must be reported immediately for injector or DPF servicing.
+
+62. DPF Regeneration: When the Diesel Particulate Filter (DPF) warning light turns on, follow the parked regeneration procedure or visit the workshop within 24 hours.
+
+63. Transmission and Clutch Care: Avoid riding the clutch pedal or resting your hand on the gear lever while driving to prevent premature clutch wear.
+
+64. Turbocharger Cool-Down: After heavy highway driving, let the engine idle for 1–2 minutes before shutting it off so the turbocharger cools down properly.
+
+65. Parking in Authorized Zones: Overnight parking is only allowed in company yards, designated truck stops, or well-lit guarded parking areas—never on highway shoulders.
+
+66. Cab Security and Locking: Always lock cab doors and roll up windows when leaving the truck unattended, even for a few minutes.
+
+67. Cash and Valuables: Drivers should avoid carrying large amounts of cash; use digital payments or company fuel/expense cards whenever possible.
+
+68. Trip Expense Receipts: All toll, parking, weighbridge, and minor repair receipts must be photographed and uploaded in the Fleet App within 24 hours of trip completion.
+
+69. Unauthorized Repairs: Minor repairs above ₹2,000 (or \$25) require prior approval from the Fleet Maintenance Manager.
+
+70. Towing Procedure: If a truck requires towing, only use an approved heavy-duty tow vendor arranged by Fleet Dispatch.
+
+71. Insurance Claim Filing: In any accident involving third-party property or injury, notify the Fleet Insurance Desk within 1 hour and cooperate with police/surveyor documentation.
+
+72. Police and RTO Checkpoints: Stay polite and cooperative at checkpoints; present all vehicle and driver documents promptly and log any challan in the Fleet App.
+
+73. Over-Speeding Alerts: Exceeding 80 km/h (or the posted truck speed limit) triggers an automated GPS alert; three alerts in a month require mandatory safety retraining.
+
+74. Harsh Braking and Acceleration: Telematics scores track harsh braking and rapid acceleration; drivers must maintain a safety score above 85%.
+
+75. Geo-Fencing Alerts: Entering restricted zones or leaving assigned state/city geo-fences without permission triggers a dispatch alert.
+
+76. Shift Scheduling and Fatigue: Dispatchers must ensure at least 10 hours of off-duty rest between consecutive long-haul shifts.
+
+77. Sick Leave and Fitness to Drive: Drivers feeling unwell, drowsy, or under medication that causes drowsiness must inform Dispatch and not operate a vehicle.
+
+78. Hydration and Nutrition: Drivers are encouraged to carry drinking water and take proper meals during rest breaks to stay alert.
+
+79. Cabin Cleanliness: Keep the cab dashboard, windshield, and floor free of clutter, loose bottles, or trash that could roll under the brake pedal.
+
+80. No Smoking in Cab: Smoking inside company trucks is strictly prohibited to protect cabin air quality and prevent fire hazards.
+
+81. Pest Control for Food Trucks: Trucks carrying food or FMCG goods must undergo monthly pest control and sanitization, with certificates logged.
+
+82. Customer Etiquette: Drivers represent the company at client sites; always be courteous, wear clean company uniform/ID, and follow client site rules.
+
+83. Confidentiality of Client Data: Delivery manifests, client addresses, and cargo values are confidential and must not be shared on social media or with outsiders.
+
+84. Return Load (Backhaul) Policy: Never pick up unauthorized third-party return loads; all backhaul cargo must be booked through Fleet Dispatch.
+
+85. Vehicle Decommissioning: Trucks reaching 500,000 km or 8 years of service undergo a full structural audit for retirement or reassignment.
+
+86. Seasonal Monsoon Prep: Before monsoon, workshops must inspect wipers, defoggers, brake seals, and tire tread depth across the entire fleet.
+
+87. Seasonal Summer Prep: Before peak summer, check radiator fans, AC systems, coolant concentration, and tire pressure (to prevent blowouts on hot roads).
+
+88. Electric / CNG Truck Charging & Refueling: For CNG/EV trucks, plan routes around approved charging/CNG stations and never let battery/CNG drop below 15%.
+
+89. High-Voltage EV Safety: Only certified EV technicians may open orange high-voltage cables or battery packs on electric trucks.
+
+90. CNG Leak Protocol: If you smell gas in a CNG truck, stop immediately, turn off the ignition, evacuate to a safe distance, and call Emergency Support.
+
+91. Key Management: Spare truck keys are stored securely at the Dispatch Office; lost keys must be reported immediately for lock/immobilizer reprogramming.
+
+92. Fleet App Offline Mode: If mobile network is unavailable, log trip milestones offline in the Fleet App; they will sync automatically once signal returns.
+
+93. Daily Mileage Reconciliation: Odometer readings at trip start and end must match GPS-logged distance within a 2% tolerance.
+
+94. Tyre Pressure Monitoring System (TPMS): If a TPMS warning appears on the dashboard, pull over at the next safe spot to inspect the tire.
+
+95. Mudflaps and Reflectors: Rear mudflaps and red/white reflective conspicuity tape must be intact and visible at all times.
+
+96. Underrun Protection Bars: Front, side, and rear underrun protection bars must be inspected for bends or loose bolts during every service.
+
+97. Driver Training Refresher: All drivers must attend a quarterly 2-hour defensive driving and fuel-efficiency refresher workshop.
+
+98. Grievance and Feedback: Drivers can report vehicle issues, route hazards, or scheduling concerns anonymously via the Fleet App Feedback tab.
+
+99. Annual Fleet Audit: Every truck undergoes an annual third-party safety and compliance audit covering brakes, emissions, GPS, and documentation.
+
+100. SOP Updates and Compliance: This SOP guide is reviewed every 6 months. Drivers and dispatchers must acknowledge any updated SOPs in the Fleet App within 7 days of release.
